@@ -112,6 +112,9 @@ The app **does not contain or distribute any manuals**. Each user uses their own
 ### Feedback
 Found a wrong value or a bug? Open an **[Issue](../../issues)** with: bike, your question, what the app showed, and what the manual says (page).
 
+### License
+Vida Vida is free software under the **GNU General Public License v3.0** — see [`LICENSE`](LICENSE). Third-party parts keep their own licences — see `THIRD-PARTY-NOTICES.md`.
+
 ---
 
 <sub>Built with <a href="https://mozilla.github.io/pdf.js/">PDF.js</a> (Apache License 2.0) — see <code>THIRD-PARTY-NOTICES.md</code>. · Λύσε, φτιάξε, δέσε — βίδα-βίδα.</sub>
